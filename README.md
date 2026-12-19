@@ -191,9 +191,6 @@ CS graduate from **ASU (2026)**, building web applications and backend APIs. Cur
 
 <h2></h2>
 
-
-<br/>
-
 <p align="center">
   <sub>Open to opportunities &amp; collaborations · <a href="mailto:muhammedhesham488@gmail.com"><b><ins>muhammedhesham488@gmail.com</ins></b></a></sub>
 </p>
