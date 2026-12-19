@@ -140,18 +140,10 @@ CS fresh graduate & Full-Stack Software Engineer specializing in building scalab
 </div>
 
 <div align="center">
-  <a href="mailto:muhammedhesham488@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammedhesham48/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cGF0aCBkPSJNMyA5aDR2MTJIM3pNOS41IDloMy44djEuN2MuNy0xLjEgMi0yIDMuNy0yIDMgMCA0IDIgNCA1VjIxaC00di02YzAtMS42LS41LTIuNS0xLjgtMi41LTEuMyAwLTIgLjktMiAyLjVWMjFoLTMuN3oiLz48L3N2Zz4=" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/muhesham__" target="_blank">
-    <img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://muhammedhesham.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  <a href="mailto:muhammedhesham488@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/muhammedhesham48/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cGF0aCBkPSJNMyA5aDR2MTJIM3pNOS41IDloMy44djEuN2MuNy0xLjEgMi0yIDMuNy0yIDMgMCA0IDIgNCA1VjIxaC00di02YzAtMS42LS41LTIuNS0xLjgtMi41LTEuMyAwLTIgLjktMiAyLjVWMjFoLTMuN3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <a href="https://x.com/muhesham__" target="_blank"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://muhammedhesham.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </div>
 
 
@@ -193,12 +185,8 @@ CS graduate from **ASU (2026)**, building web applications and backend APIs. Cur
 ### 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/muuhesham">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=muuhesham&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Muhammed Hesham GitHub Stats" />
-  </a>
-  <a href="https://github.com/muuhesham">
-    <img height="180" src="https://streak-stats.demolab.com?user=muuhesham&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Muhammed Hesham GitHub Streak" />
-  </a>
+  <a href="https://github.com/muuhesham"><img height="180" src="https://github-readme-stats.vercel.app/api?username=muuhesham&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Muhammed Hesham GitHub Stats" /></a>
+  <a href="https://github.com/muuhesham"><img height="180" src="https://streak-stats.demolab.com?user=muuhesham&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Muhammed Hesham GitHub Streak" /></a>
 </div>
 
 <h2></h2>
