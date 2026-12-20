@@ -140,9 +140,9 @@ CS fresh graduate & Full-Stack Software Engineer specializing in building scalab
 </div>
 
 <div align="center">
-  <a href="mailto:muhammedhesham488@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/muhammed-hesham48/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cGF0aCBkPSJNMyA5aDR2MTJIM3pNOS41IDloMy44djEuN2MuNy0xLjEgMi0yIDMuNy0yIDMgMCA0IDIgNCA1VjIxaC00di02YzAtMS42LS41LTIuNS0xLjgtMi41LTEuMyAwLTIgLjktMiAyLjVWMjFoLTMuN3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
-  <a href="https://x.com/muhesham__" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:muhammedhesham.contact@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/muhesham48" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cGF0aCBkPSJNMyA5aDR2MTJIM3pNOS41IDloMy44djEuN2MuNy0xLjEgMi0yIDMuNy0yIDMgMCA0IDIgNCA1VjIxaC00di02YzAtMS42LS41LTIuNS0xLjgtMi41LTEuMyAwLTIgLjktMiAyLjVWMjFoLTMuN3oiLz48L3N2Zz4=" alt="LinkedIn" /></a>
+  <a href="https://x.com/muhesham48" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://muhammedhesham.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 </div>
 
@@ -192,6 +192,6 @@ CS graduate from **ASU (2026)**, building web applications and backend APIs. Cur
 <h2></h2>
 
 <p align="center">
-  <sub>Open to opportunities &amp; collaborations · <a href="mailto:muhammedhesham488@gmail.com"><b><ins>muhammedhesham488@gmail.com</ins></b></a></sub>
+  <sub>Open to opportunities &amp; collaborations · <a href="mailto:muhammedhesham.contact@gmail.com"><b><ins>muhammedhesham.contact@gmail.com</ins></b></a></sub>
 </p>
 
