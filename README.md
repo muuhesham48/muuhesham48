@@ -126,7 +126,7 @@ CS fresh graduate & Full-Stack Software Engineer specializing in building scalab
 
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=muuhesham&style=flat-square&color=58A6FF" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=muuhesham48&style=flat-square&color=58A6FF" alt="Profile views" />
 </p>
 
 <div align="center">
@@ -185,8 +185,8 @@ CS graduate from **ASU (2026)**, building web applications and backend APIs. Cur
 ### 📊 GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/muuhesham"><img height="180" src="https://github-readme-stats.vercel.app/api?username=muuhesham&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Muhammed Hesham GitHub Stats" /></a>
-  <a href="https://github.com/muuhesham"><img height="180" src="https://streak-stats.demolab.com?user=muuhesham&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Muhammed Hesham GitHub Streak" /></a>
+  <a href="https://github.com/muuhesham48"><img height="180" src="https://github-readme-stats.vercel.app/api?username=muuhesham&show_icons=true&hide_border=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Muhammed Hesham GitHub Stats" /></a>
+  <a href="https://github.com/muuhesham48"><img height="180" src="https://streak-stats.demolab.com?user=muuhesham&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="Muhammed Hesham GitHub Streak" /></a>
 </div>
 
 <h2></h2>
